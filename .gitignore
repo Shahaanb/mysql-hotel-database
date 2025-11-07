@@ -1,0 +1,8 @@
+# Configuration files with secrets
+.env
+config.py
+credentials.json
+
+# IDE files
+.vscode/
+.idea/
