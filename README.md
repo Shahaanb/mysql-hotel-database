@@ -12,7 +12,7 @@ This project is a complete relational database for a hotel management system, bu
 
 ## 📋 Schema Overview
 
-The database (`hotels_I007_I013_I015`) includes the following 10 tables:
+The database (`hotels`) includes the following 10 tables:
 
 * **HOTEL**: Stores branch information.
 * **EMPLOYEE**: Manages staff, their positions, and salaries.
@@ -50,7 +50,7 @@ You can re-create this entire database and explore the data by following these s
 4.  **Explore the Queries:**
     You can now explore the data. This project includes several sample queries in the `queries.sql` file. You can run them like this:
     ```bash
-    mysql -u root -p hotels_I007_I013_I015 < queries.sql
+    mysql -u root -p hotels < queries.sql
     ```
 
 ## 🔍 Sample Queries (`queries.sql`)
